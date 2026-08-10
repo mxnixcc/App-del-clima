@@ -50,7 +50,9 @@ Obtiene información del clima actual de una ciudad en dos pasos:
 
 Convierte el nombre de la ciudad en coordenadas (lat/lon)
 Consulta el clima usando esas coordenadas
+
 🔧 Parámetros
+
 Parámetro	Tipo	Obligatorio	Descripción
 city	string	✅ Sí	Nombre de la ciudad a consultar
 Ejemplo válido:
